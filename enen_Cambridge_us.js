@@ -36,7 +36,7 @@ class enen_Cambridge_us {
                 return node.innerText.trim();
         }
 
-        let base = 'https://dictionary.cambridge.org/search/essential-american-english/direct/?q=';
+        let base = 'https://dictionary.cambridge.org/search/english/direct/?q=';
         let url = base + encodeURIComponent(word);  
         let doc = '';
         try {
