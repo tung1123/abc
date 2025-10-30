@@ -1,5 +1,5 @@
 /* global api */
-class enen_Cambridge_us {
+class enen_Cambridge {
     constructor(options) {
         this.options = options;
         this.maxexample = 2;
@@ -10,7 +10,7 @@ class enen_Cambridge_us {
         let locale = await api.locale();
         if (locale.indexOf('CN') != -1) return '剑桥英英';
         if (locale.indexOf('TW') != -1) return '劍橋英英';
-        return 'Cambridge EN->EN Dictionary (US)';
+        return 'Cambridge EN->EN Dictionary';
     }
 
     setOptions(options) {
